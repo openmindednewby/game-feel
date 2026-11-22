@@ -1,5 +1,7 @@
 export { Trauma, smoothNoise } from './shake/trauma';
 export type { ShakeOffset, ShakeRotation, TraumaOptions } from './shake/trauma';
+export { WEIGHT_CAP_MS, checkWeightLadder, defineWeightLadder } from './weight/weightLadder';
+export type { WeightBreach, WeightLadder, WeightRung, WeightStep } from './weight/weightLadder';
 export { HitstopClock } from './hitstop/hitstopClock';
 export type { HitstopOptions } from './hitstop/hitstopClock';
 export {
